@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 48" width="160" height="48">
+  <defs>
+    <linearGradient id="lgw1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.95" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(0,0)">
+    <rect x="6" y="6" width="36" height="36" rx="8" fill="url(#lgw1)" />
+    <path fill="#fff" d="M15 32 L33 16 L31 14 L13 30 Z" opacity="0.95" />
+    <text x="56" y="32" font-family="Inter, sans-serif" font-weight="800" font-size="20" fill="#111">MegaBlog</text>
+    <text x="56" y="43" font-family="Inter, sans-serif" font-size="12" fill="#6b7280">Dev UI</text>
+  </g>
+</svg>
